@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Introduction to OOP",
+    "content": "Object-Oriented Programming (OOP) is based on objects that contain data and methods."
+  },
+  {
+    "title": "Data Types",
+    "content": "Java supports primitive data types like int, char, float, double, boolean."
+  },
+  {
+    "title": "Operators and Expressions",
+    "content": "Operators perform operations on variables and values. Examples: +, -, *, /, %."
+  }
+]

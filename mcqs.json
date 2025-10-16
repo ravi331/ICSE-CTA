@@ -1,0 +1,26 @@
+[
+  {
+    "chapter": "Data Types",
+    "question": "Which of these is a primitive data type in Java?",
+    "options": [
+      "String",
+      "int",
+      "Array",
+      "Class"
+    ],
+    "answer": "int",
+    "explanation": "int is a primitive data type."
+  },
+  {
+    "chapter": "Operators and Expressions",
+    "question": "What is the output of 5 + 3 * 2?",
+    "options": [
+      "16",
+      "11",
+      "13",
+      "10"
+    ],
+    "answer": "11",
+    "explanation": "Multiplication has higher precedence than addition."
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "chapter": "Mathematical Functions",
+    "title": "Find Square Root using Math.sqrt()",
+    "code": "import java.util.*;\\nclass Main {\\n public static void main(String[] args){\\n double n=25;\\n System.out.println(Math.sqrt(n));\\n }\\n}",
+    "output": "5.0"
+  }
+]
